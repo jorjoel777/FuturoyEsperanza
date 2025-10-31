@@ -1,0 +1,5 @@
+{
+  "name": "Futuro y Esperanza Landing Page",
+  "description": "A responsive landing page for the 'Futuro y Esperanza' event, designed to match a provided visual mockup. It features information about speakers, event details, a registration form that sends an email, and a WhatsApp contact link. The user mentioned Next.js for SEO, but this is a client-side rendered React application as per the environment constraints.",
+  "requestFramePermissions": []
+}
